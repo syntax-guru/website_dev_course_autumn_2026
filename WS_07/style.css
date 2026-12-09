@@ -1,0 +1,32 @@
+h1 {
+  font-size: clamp(2rem, 9vw, 4rem);
+}
+
+p {
+  font-size: clamp(0.875rem, 2vw, 1.25rem);
+}
+
+.soccer-player {
+    width: 100%;
+    min-width: 0;
+    border-radius: 2%;
+    border: 5px solid #ffc107; /* Bootstrap's warning color */
+}
+
+@media (min-width: 992px) {
+    .soccer-player {
+        width: 50%;
+    }
+}
+
+.shadow-top {
+  box-shadow: 0 -0.1rem 2rem rgba(76, 1, 1, 0.25);
+}
+
+.icon-blue {
+  filter: invert(34%) sepia(86%) saturate(2700%) hue-rotate(209deg);
+}
+
+.bg-mem {
+  background-color: #e2e8ef; /* Bootstrap's light color */
+}
