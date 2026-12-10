@@ -14,19 +14,8 @@ p {
 }
 
 @media (min-width: 992px) {
-    /* Wrapper takes half the row; its height follows the text column */
-    .soccer-wrap {
-        flex: 0 0 50%;
-        position: relative;
-    }
-
-    /* Image fills the wrapper exactly, cropping instead of stretching */
     .soccer-player {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
+        width: 50%;
     }
 }
 
